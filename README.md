@@ -103,8 +103,7 @@ Each gene is represented by its mean and sample standard deviation at every stag
 The PPI contributes $Q$ from the change in healthy-reference correlations when each sample is added separately, and $K$ from stage-level correlation rewiring supported by a gain in correlation strength. The per-gene contribution is
 
 $$
-S = C_A\left(1 + \frac{Q}{(n_0+1)^2}\right)
-  + C_\sigma\frac{K}{3\sqrt{3}/4},
+S = C_A\left(1 + \frac{Q}{(n_0+1)^2}\right) + C_\sigma\frac{K}{3\sqrt{3}/4},
 $$
 
 where $n_0$ is the healthy sample count. The query response uses the same healthy reference for all samples. The coordination term adds to the dispersion component, and genes without PPI neighbors retain their marginal score.
