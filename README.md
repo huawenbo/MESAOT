@@ -1,4 +1,6 @@
-# MESA-OT
+# MESAOT: Cross-species analysis of sepsis with multireference optimal transport links serglycin to endothelial proteolysis
+
+[![release](https://img.shields.io/badge/release-v1.0.0-orange.svg)](https://img.shields.io/badge/release-v1.0.0-orange.svg)
 
 MESA-OT identifies candidate critical transitions in disease progression and prioritizes genes for investigating the molecular changes at those transitions. It compares shifts in average expression and variation across samples against healthy and disease-stage references. A weighted protein–protein interaction (PPI) network gives biological context to changes in co-expression between genes whose products interact. The analysis is retrospective and uses samples grouped by ordered disease stages.
 
