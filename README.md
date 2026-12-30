@@ -2,6 +2,8 @@
 
 MESA-OT identifies candidate critical transitions in disease progression and prioritizes genes for investigating the molecular changes at those transitions. It compares shifts in average expression and variation across samples against healthy and disease-stage references. A weighted protein–protein interaction (PPI) network gives biological context to changes in co-expression between genes whose products interact. The analysis is retrospective and uses samples grouped by ordered disease stages.
 
+<img src="assets/Overview.png" alt="Overview" style="zoom: 25%;" />
+
 ## Datasets
 
 The six cohorts cover metabolic liver disease, acute lung injury, cancer progression, and sepsis. Sample and group counts refer to the archived MESA-OT inputs and include the reference group.
